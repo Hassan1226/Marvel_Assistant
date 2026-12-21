@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Who directed Black Panther?",
+    "relevant_id": "black-panther-2018",
+    "type": "keyword"
+  },
+  {
+    "question": "Which movie started the whole MCU?",
+    "relevant_id": "iron-man-2008",
+    "type": "paraphrase"
+  },
+  {
+    "question": "What are the six Infinity Stones and where were they kept?",
+    "relevant_id": "infinity-stones",
+    "type": "keyword"
+  },
+  {
+    "question": "How much money did Endgame make?",
+    "relevant_id": "avengers-endgame-2019",
+    "type": "keyword"
+  },
+  {
+    "question": "Which Marvel film earned an R rating?",
+    "relevant_id": "deadpool-wolverine-2024",
+    "type": "paraphrase"
+  },
+  {
+    "question": "Who is playing Doctor Doom?",
+    "relevant_id": "avengers-doomsday",
+    "type": "keyword"
+  },
+  {
+    "question": "Who made the Thor movie with the Hulk and Hela?",
+    "relevant_id": "thor-ragnarok-2017",
+    "type": "paraphrase"
+  },
+  {
+    "question": "How did Disney get the rights to the X-Men?",
+    "relevant_id": "company-background",
+    "type": "paraphrase"
+  },
+  {
+    "question": "What happens to Tony Stark at the end of the Infinity Saga?",
+    "relevant_id": "avengers-endgame-2019",
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which Marvel movie was nominated for Best Picture?",
+    "relevant_id": "black-panther-2018",
+    "type": "paraphrase"
+  },
+  {
+    "question": "Who played Spider-Man in No Way Home?",
+    "relevant_id": "spider-man-no-way-home-2021",
+    "type": "keyword"
+  },
+  {
+    "question": "What was the first Marvel show on Disney+?",
+    "relevant_id": "wandavision-2021",
+    "type": "paraphrase"
+  },
+  {
+    "question": "Who directed Titanic?",
+    "relevant_id": null,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What is the capital of France?",
+    "relevant_id": null,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What is the plot of Avatar 3?",
+    "relevant_id": null,
+    "type": "unanswerable"
+  }
+]
